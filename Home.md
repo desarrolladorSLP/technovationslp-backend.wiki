@@ -43,4 +43,27 @@ as check the deliverable to indicate it has been completed from the tecker persp
 
 Mentors must accept/reject deliverables of the teckers along with a comment to indicate what are they missing.
 
+# Events
+
+The applications can be connected to one or more google calendars so we have the ability to show any events.
+
+Administrators can choose events to send notifications to users.   
+
+# Programs
+
+Administrators can create programs. A program consist of a catalog with name and description for every program only.  
+
+# Program Batch
+
+In order to use a program, it has batches. A batch corresponds to a program carried out on specific dates, it has 
+a start date and an end date.
+
+A batch is defined by a name for the batch, start date, end date and description
+
+Must of other entities are related to a batch program:
+
+- User can be associated to one or more batch programs 
+- A session belongs to one batch program
+- Every batch program can be connected to a different google calendar, so events belong to a batch program   
+
 
