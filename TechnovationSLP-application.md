@@ -8,7 +8,7 @@ The application is intended to be used by:
 * **staff** People helping to achieve success in any of the programs 
 * **mentors** People helping specifically with mentoring to teckers 
 
-# Session: 
+# Session
 
 A session entity corresponds to the common classes day Technovation people have every Sunday. 
 
@@ -19,4 +19,7 @@ Some features are linked to sessions:
  * Staff can create surveys to be answered by any of the group of users per session
  * Staff can send information to any group of users per session like announcements that need (or not) to be confirmed of received/aware.  
 
+# Stars
+
+A star means a recognition given or received. Any user can give stars to any other user along with a message to explain the nature of the recognition. 
 
