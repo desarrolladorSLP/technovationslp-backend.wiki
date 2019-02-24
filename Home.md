@@ -8,6 +8,11 @@ The application is intended to be used by:
 * **staff** People helping to achieve success in any of the programs 
 * **mentors** People helping specifically with mentoring to teckers 
 
+## Mentors
+
+Teckers can be assigned to one or more mentors by staff people in order to allow mentors to monitor the
+progress of their mentees   
+
 # Session
 
 A session entity corresponds to the common classes day Technovation people have every Sunday. 
@@ -21,5 +26,20 @@ Some features are linked to sessions:
 
 # Stars
 
-A star means a recognition given or received. Any user can give stars to any other user along with a message to explain the nature of the recognition. 
+A star means a recognition given or received. Any user can give stars to any other user along with a message to explain the nature of the recognition.
+
+# Deliverables   
+
+A deliverable corresponds to something that the tecker must complete on a specific date. 
+It can be linked to a session in three ways:
+
+- Work on deliverable starts on a specific session
+- The deliverable must be completed before a specific session
+- The deliverable will be developed as part of the work on a specific session
+
+Teckers and parents can review the list of deliverables filtering by session or see them all together as well 
+as check the deliverable to indicate it has been completed from the tecker perspective.
+
+Mentors must accept/reject deliverables of the teckers along with a comment to indicate what are they missing.
+
 
