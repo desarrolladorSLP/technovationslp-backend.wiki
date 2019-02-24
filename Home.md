@@ -46,10 +46,10 @@ Mentors must accept/reject deliverables of the teckers along with a comment to i
 A deliverable can be in one of 4 status:
 - ToDo
 - In Progress
-- Done
+- Ready for review
+- Accepted
+- Rejected
 - Blocked
-
-Only the owner of the deliverable (the tecker) can change the status.
 
 # Events
 
