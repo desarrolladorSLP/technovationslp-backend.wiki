@@ -43,6 +43,14 @@ as check the deliverable to indicate it has been completed from the tecker persp
 
 Mentors must accept/reject deliverables of the teckers along with a comment to indicate what are they missing.
 
+A deliverable can be in one of 4 status:
+- ToDo
+- In Progress
+- Done
+- Blocked
+
+Only the owner of the deliverable (the tecker) can change the status.
+
 # Events
 
 The applications can be connected to one or more google calendars so we have the ability to show any events.
