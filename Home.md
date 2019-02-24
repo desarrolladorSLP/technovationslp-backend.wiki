@@ -75,3 +75,8 @@ Must of other entities are related to a batch program:
 - Every batch program can be connected to a different google calendar, so events belong to a batch program   
 
 
+## Batch history
+
+Any staff user can add events to the history of the batch so general public can follow the success of the programs through this history
+
+
