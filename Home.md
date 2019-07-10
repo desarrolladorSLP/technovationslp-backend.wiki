@@ -25,6 +25,8 @@ Some features are linked to sessions:
  * Staff can create surveys to be answered by any of the group of users per session
  * Staff can send information to any group of users per session like announcements that need (or not) to be confirmed of received/aware.  
 
+* Surveys are not part of MVP
+
 # Stars
 
 A star means a recognition given or received. Any user can give stars to any other user along with a message to explain the nature of the recognition.
