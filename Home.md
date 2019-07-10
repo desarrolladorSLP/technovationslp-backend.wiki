@@ -31,6 +31,8 @@ Some features are linked to sessions:
 
 A star means a recognition given or received. Any user can give stars to any other user along with a message to explain the nature of the recognition.
 
+* Stars are not part of MVP
+
 # Deliverables   
 
 A deliverable corresponds to something that the tecker must complete on a specific date. 
