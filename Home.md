@@ -53,13 +53,18 @@ A deliverable can be in one of 6 status:
 - Ready for review
 - Accepted
 - Rejected
-- Blocked
+- Blocked - Set by the tecker or mentor along with a comment
+
+* If the deliverable falls into blocked status a warning must be sent to mentors and administrators. 
+* Warnings are push notifications along with an email
 
 # Events
 
 The applications can be connected to one or more google calendars so we have the ability to show any events.
 
-Administrators can choose events to send notifications to users.   
+Administrators can choose events to send notifications to users.  
+
+* events are not part of MVP 
 
 # Programs
 
@@ -67,14 +72,13 @@ Administrators can create programs. A program consist of a catalog with name and
 
 # Program Batch
 
-In order to use a program, it has batches. A batch corresponds to a program carried out on specific dates, it has 
-a start date and an end date.
+In order to use a program, it has batches. A batch corresponds to a program carried out on specific dates, it has a start date and an end date.
 
 A batch is defined by a name for the batch, start date, end date and description
 
-Must of other entities are related to a batch program:
+Most of other entities are related to a batch program:
 
-- User can be associated to one or more batch programs 
+- User can be associated to one or more batch programs except administrators 
 - A session belongs to one batch program
 - Every batch program can be connected to a different google calendar, so events belong to a batch program   
 
