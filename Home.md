@@ -87,4 +87,6 @@ Most of other entities are related to a batch program:
 
 Any staff user can add events to the history of the batch so general public can follow the success of the programs through this history
 
+## API
 
+The API is explained [here](API)
