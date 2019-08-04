@@ -38,3 +38,5 @@ Where
 * name. Name of the user as it was retrieved by firebase to the backend (or as the user configured by himself on profile screen of some client application)
 * email. Email retrieved by firebase to the backend
 * enabled. Indicates if the user is allowed to use the application, whether it has been validated or not. 
+
+[Back](API)
