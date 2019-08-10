@@ -24,7 +24,7 @@ Response is a JSON document with below structure:
     "access_token": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJ2YWxpZGF0ZWQiOmZhbHNlLCJ1c2VyX25hbWUiOiI2SWpoNXM1aUxRWkJFT055R21rdDlEcldLTU8yIiwic2NvcGUiOlsicmVhZCIsIndyaXRlIl0sIm5hbWUiOiJJdmFuIFVyZXN0aSIsImV4cCI6MTU2NDkzNTU2OSwiYXV0aG9yaXRpZXMiOlsiUk9MRV9BRE1JTklTVFJBVE9SIl0sImp0aSI6IjdlZGFkMGE1LTI1OTktNDM3ZC1iNWZhLTQ5YzM5Y2Q4ZWUwZiIsImVtYWlsIjoiaXZhbi51cmVzdGlAZ21haWwuY29tIiwiZW5hYmxlZCI6ZmFsc2UsImNsaWVudF9pZCI6InRlY2hub3ZhdGlvbnNscC1hcHAifQ.PnWCByYfqFWC2Ng-SbMTfepCCswbl-hBWlQClsqvd9D5qjG2xLapq4BoW8oOAThdJpBfyXXMhRgLKM-89Tr_wHquUop-d8QKhKljSr4XSv_9_EcpZ5o4sOCR57yyd6hkrXaVJx_qN-vrF-3PWZ6WDwPxsicrN1KvuFUVR3Z4HgdC357-zziM2d_RQeeyoo1Yz9okNiVKkmfjFI7qE0pyXjYfs1wyIIGzkGedskphtUcuZeDLcdVdEnh_MsOb35q-dKRYo_nG0Yh4Mz4vJHtMniWnugi1usNFvUso6qLPiZMTWgy8HAV8WRkRSXtySkMAjDqpUVPHgKvJpChuVg1r3g",
     "expiresIn": 3599,
     "tokenType": "bearer",
-    "validated": false,
+    "validated": true,
     "name": "Ivan Uresti",
     "email": "ivan.uresti@gmail.com",
     "enabled": false,
@@ -41,5 +41,6 @@ Where
 * name. Name of the user as it was retrieved by firebase to the backend (or as the user configured by himself on profile screen of some client application)
 * email. Email retrieved by firebase to the backend
 * enabled. Indicates if the user is allowed to use the application, whether it has been validated or not. 
+* roles. List of roles associated to the user
 
 [Back](API)
