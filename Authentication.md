@@ -27,7 +27,10 @@ Response is a JSON document with below structure:
     "validated": false,
     "name": "Ivan Uresti",
     "email": "ivan.uresti@gmail.com",
-    "enabled": false
+    "enabled": false,
+    "roles":[
+       "ROLE_ADMINISTRATOR"
+    ]
 }
 ```
 Where 
