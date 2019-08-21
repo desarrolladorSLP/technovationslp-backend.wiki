@@ -54,6 +54,7 @@ A deliverable can be in one of 6 status:
 - Accepted
 - Rejected
 - Blocked - Set by the tecker or mentor along with a comment
+- Overdue - when the deliverable hasn't been delivered after the deliver date
 
 * If the deliverable falls into blocked status a warning must be sent to mentors and administrators. 
 * Warnings are push notifications along with an email
