@@ -1,11 +1,12 @@
-#Messages
-With the API it is possible that the user send and receie messages
-the messages are divided in two list
+
+With the API it is possible that the user send and receie messages the messages are divided in two list
 * direct messages
 * broadcast mesages
 
 ## Send messages
+
 ### Request
+
 Method: POST
 Roles allowed: *
 URL: https://{{TECHNOVATIONSLP_URL}}/api/messages/send
