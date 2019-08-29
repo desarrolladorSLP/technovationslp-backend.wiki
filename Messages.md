@@ -55,7 +55,7 @@ List of messages with below structure
         "subject": "title of the message",
         "body": "body of the message",
         "timestamp":  "YYYY-MM-DDTHH:mm:ss.sss"
-      }, {...}
+      }, {"..."}
   ],
   "broadcastMessages": [
       {
@@ -64,7 +64,7 @@ List of messages with below structure
         "subject": "title of the message",
         "body": "body of the message",
         "timestamp":  "YYYY-MM-DDTHH:mm:ss.sss"
-      }, {...}
+      }, {"..."}
   ]
 }
 ```
