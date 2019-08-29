@@ -15,7 +15,7 @@ With the API it is possible that the user send and receie messages the messages 
 * Body: content-type = application/json
 ```json
 {
-   "users": <list of users id>,
+   "users": "<list of users id>",
    "subject": "<title of the message>",
    "body": "<body of the message>"
 }
@@ -28,7 +28,7 @@ Message send including new id
    "id": "2f07f87e-9572-4c5b-89ca-b6a812888e23",
    "subject": "<title of the message>",
    "body" : "<body of the message>",
-   "timestamp": YYYY-MM-DDTHH:mm:ss.sss
+   "timestamp": "YYYY-MM-DDTHH:mm:ss.sss"
 }
 ```
 
@@ -50,20 +50,20 @@ List of messages with below structure
 {
   "directMessages": [
       {
-        "sender": sender name",
+        "sender": "sender name",
         "senderImage": "url for retrieve image",
         "subject": "title of the message",
         "body": "body of the message",
-        "timestamp":  YYYY-MM-DDTHH:mm:ss.sss
+        "timestamp":  "YYYY-MM-DDTHH:mm:ss.sss"
       }, {...}
   ],
   "broadcastMessages": [
       {
-        "sender": sender name",
+        "sender": "sender name",
         "senderImage": "url for retrieve image",
         "subject": "title of the message",
         "body": "body of the message",
-        "timestamp":  YYYY-MM-DDTHH:mm:ss.sss
+        "timestamp":  "YYYY-MM-DDTHH:mm:ss.sss"
       }, {...}
   ]
 }
