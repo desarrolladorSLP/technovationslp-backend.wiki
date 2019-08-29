@@ -17,7 +17,7 @@ With the API it is possible that the user send and receie messages the messages 
 {
    "users": <list of users id>
    "subject": "<title of the message>"
-   "body" : "<body of the message>"
+   "body": "<body of the message>"
 }
 ```
 
