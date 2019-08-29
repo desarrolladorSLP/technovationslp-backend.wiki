@@ -15,8 +15,8 @@ With the API it is possible that the user send and receie messages the messages 
 * Body: content-type = application/json
 ```json
 {
-   "users": <list of users id>
-   "subject": "<title of the message>"
+   "users": <list of users id>,
+   "subject": "<title of the message>",
    "body": "<body of the message>"
 }
 ```
@@ -25,21 +25,25 @@ With the API it is possible that the user send and receie messages the messages 
 Message send including new id
 ```json
 {
-   "id": "2f07f87e-9572-4c5b-89ca-b6a812888e23"
-   "subject": "<title of the message>"
-   "body" : "<body of the message>"
+   "id": "2f07f87e-9572-4c5b-89ca-b6a812888e23",
+   "subject": "<title of the message>",
+   "body" : "<body of the message>",
    "timestamp": YYYY-MM-DDTHH:mm:ss.sss
 }
 ```
 
 ## List messages
+
 List all messages in two list
+
 ### Request 
-Method: GET
-Roles allowed: *
-URL :https://{{TECHNOVATIONSLP_URL}}/api/messages
+
+* Method: GET
+* Roles allowed: *
+* URL :https://{{TECHNOVATIONSLP_URL}}/api/messages
 
 ### Response
+
 List of messages with below structure
 
 ```json
@@ -47,18 +51,18 @@ List of messages with below structure
   "directMessages": [
       {
         "sender": sender name",
-        "senderImage": "url for retrieve image"
-        "subject": "title of the message"
-        "body": "body of the message"
+        "senderImage": "url for retrieve image",
+        "subject": "title of the message",
+        "body": "body of the message",
         "timestamp":  YYYY-MM-DDTHH:mm:ss.sss
       }, {...}
   ],
   "broadcastMessages": [
       {
         "sender": sender name",
-        "senderImage": "url for retrieve image"
-        "subject": "title of the message"
-        "body": "body of the message"
+        "senderImage": "url for retrieve image",
+        "subject": "title of the message",
+        "body": "body of the message",
         "timestamp":  YYYY-MM-DDTHH:mm:ss.sss
       }, {...}
   ]
