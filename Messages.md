@@ -7,12 +7,12 @@ With the API it is possible that the user send and receie messages the messages 
 
 ### Request
 
-Method: POST
-Roles allowed: *
-URL: https://{{TECHNOVATIONSLP_URL}}/api/messages/send
-Header:
+* Method: POST
+* Roles allowed: *
+* URL: https://{{TECHNOVATIONSLP_URL}}/api/messages/send
+* Header:
   * Authorization. access_token (Bearer)
-Body: content-type = application/json
+* Body: content-type = application/json
 ```json
 {
    "users": <list of users id>
