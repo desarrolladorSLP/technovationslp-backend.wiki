@@ -22,6 +22,7 @@ List of users with below structure:
         "id": "835102e8-470d-4a8e-9ae0-0a5dc898b02a",
         "name": "Ivan Uresti",
         "preferredEmail": "ivan.uresti@gmail.com",
+        "imageUrl: "http://image.png"
         "enabled": false,
         "validated": false,
         "roles": [
@@ -51,6 +52,7 @@ List of users with below structure:
         "name": "Ivan Uresti",
         "preferredEmail": "ivan.uresti@gmail.com",
         "phoneNumber":"1234566712",
+        "imageUrl: "http://image.png"
         "enabled": true,
         "validated": true,
         "roles": [
@@ -80,6 +82,7 @@ Users object with below structure:
     "name": "Ivan Uresti",
     "preferredEmail": "ivan.uresti@gmail.com",
     "phoneNumber":"1234566712",
+    "imageUrl: "http://image.png"
     "enabled": true,
     "validated": true,
     "roles": [
@@ -102,6 +105,7 @@ Users object with below structure:
 {
     "id": "835102e8-470d-4a8e-9ae0-0a5dc898b02a",
     "name": "Ivan Uresti",
+    "imageUrl: "http://image.png"
     "preferredEmail": "ivan.uresti@gmail.com",
     "phoneNumber":"1234566712"
 }
@@ -117,6 +121,7 @@ Users object with below structure:
     "name": "Ivan Uresti",
     "preferredEmail": "ivan.uresti@gmail.com",
     "phoneNumber":"1234566712",
+    "imageUrl: "http://image.png"
     "enabled": true,
     "validated": true,
     "roles": [
