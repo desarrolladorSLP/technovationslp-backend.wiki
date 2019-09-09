@@ -1,7 +1,7 @@
 
 With the API it is possible that the user send and receie messages the messages are divided in two list
-* direct messages
-* broadcast mesages
+* high priority messages
+* low priority mesages
 
 ## Send messages
 
@@ -48,21 +48,19 @@ List of messages with below structure
 
 ```json
 {
-  "directMessages": [
+  "highPriority": [
       {
         "sender": "sender name",
         "senderImage": "url for retrieve image",
         "subject": "title of the message",
-        "body": "body of the message",
         "timestamp":  "YYYY-MM-DDTHH:mm:ss.sss"
       }, {"..."}
   ],
-  "broadcastMessages": [
+  "lowPriority": [
       {
         "sender": "sender name",
         "senderImage": "url for retrieve image",
         "subject": "title of the message",
-        "body": "body of the message",
         "timestamp":  "YYYY-MM-DDTHH:mm:ss.sss"
       }, {"..."}
   ]
