@@ -164,3 +164,39 @@ List of sessions by batch
 * Method: POST
 * Roles allowed: TECKER, STAFF, MENTOR
 * URL: http://{{TECHNOVATIONSLP_URL}}/api/session/confirm/{session-id}
+* Headers:
+  * Authorization. access_token (Bearer)
+
+### Response 
+
+200 (no body) or 409 (conflict) user has been confirmed already
+
+## List all users confirmed in a specific session
+
+### Request
+* Method: GET
+* Roles allowed: ADMINISTRATOR, STAFF, MENTOR
+* URL: http://{{TECHNOVATIONSLP_URL}}/api/session/people/{session-id}
+* Headers: 
+  * Authorization. access_token (Bearer)
+
+### Response
+```json
+[
+  {
+    "id": "14bc9831-624b-49e6-9d4e-19fb30708dd5",
+    "name": "user4",
+    "preferredEmail": "user4@mail.com",
+    "pictureUrl": "/fake-pictures/user4.jpg",
+    "enabled": true,
+    "validated": true,
+    "roles": [
+         {
+            "name": "ROLE_TECKER",
+            "description": "Main consumers of the programs provided by the organization, for many of the programs they are supposed to be kids"
+         }
+    ]
+  }
+]
+```
+
