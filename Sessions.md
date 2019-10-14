@@ -110,7 +110,7 @@ List of sessions with below structure
 
 * Method: GET
 * Roles allowed: *
-* URL: http://{{TECHNOVATIONSLP_URL}}/api/session/<session-id>
+* URL: http://{{TECHNOVATIONSLP_URL}}/api/session/session-id
 * Headers:
   * Authorization. access_token (Bearer)
 
@@ -136,7 +136,7 @@ Session or 404 (not found)
 ### Request
 * Method: GET
 * Roles allowed: *
-* URL: http://{{TECHNOVATIONSLP_URL}}/api/session/batch/<batch-id>
+* URL: http://{{TECHNOVATIONSLP_URL}}/api/session/batch/batch-id
 * Headers:
   * Authorization. access_token (Bearer)
 
@@ -163,4 +163,4 @@ List of sessions by batch
 ### Request
 * Method: POST
 * Roles allowed: TECKER, STAFF, MENTOR
-* URL: http://{{TECHNOVATIONSLP_URL}}/api/session/confirm/<session-id>
+* URL: http://{{TECHNOVATIONSLP_URL}}/api/session/confirm/session-id
