@@ -77,6 +77,19 @@ Session updated
   "batchId": "3331d9b1-211c-45b5-859c-e92686bbaf77"
 }
 ```
+## Delete session
+
+### Request
+
+* Method: DELETE
+* Roles allowed: ADMINISTRATOR
+* URL: http://{{TECHNOVATIONSLP_URL}}/api/session/{sessionId}
+* Headers: 
+  * Authorization. access_token (Bearer)
+
+### Response
+200 (no body) or 409 (conflict) can't delete the session
+
 
 ## List all sessions
 
