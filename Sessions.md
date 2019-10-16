@@ -77,6 +77,7 @@ Session updated
   "batchId": "3331d9b1-211c-45b5-859c-e92686bbaf77"
 }
 ```
+
 ## Delete session
 
 ### Request
