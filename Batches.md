@@ -24,7 +24,7 @@ With the API is possible create, read and update batches.
 Batch created including new id:
 ```json
 {
-   "id": "f4f166a6-49c5-4fd8-ac89-02fd34cc2e30"
+   "id": "f4f166a6-49c5-4fd8-ac89-02fd34cc2e30",
    "name": "Teckers 2020",
    "startDate": "2020-02-20",
    "endDate": "2020-07-20",
