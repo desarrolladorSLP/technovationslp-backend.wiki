@@ -25,7 +25,7 @@ Batch created including new id:
 ```json
 {
    "id": "f4f166a6-49c5-4fd8-ac89-02fd34cc2e30"
-   "name":"Teckers 2020",
+   "name": "Teckers 2020",
    "startDate": "2020-02-20",
    "endDate": "2020-07-20",
    "notes": "Notes for teckers 2022",
@@ -33,7 +33,7 @@ Batch created including new id:
 }
 ```
 
-##Update batch
+## Update batch
 
 ### Request
 
